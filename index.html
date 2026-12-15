@@ -1,464 +1,142 @@
-<!DOCTYPE HTML>
-<!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Arthur S. Magalhães</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur S. Magalhães</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--panel:rgba(12,18,32,.88);--ink:#e8edf7;--link:#93c0ff;--warm:#ffab73;--line:#31405e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.12rem/1.65 Newsreader,Georgia,serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(images/background.jpg) center/cover}
+h1,h2,h3,nav{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.2}
+a{color:var(--link)}
+nav{position:sticky;top:0;z-index:2;background:var(--panel);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;padding:.6rem}
+nav a{color:var(--ink);text-decoration:none;padding:.4rem .9rem;border-radius:2rem}
+nav a:hover{background:var(--line)}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+.page{max-width:68rem;margin:2rem auto;padding:0 1rem;display:grid;grid-template-columns:17rem minmax(0,1fr);gap:2rem;align-items:start}
+aside{position:sticky;top:5rem;text-align:center}
+aside img{width:15rem;height:15rem;max-width:100%;object-fit:cover;border-radius:50%;border:5px solid var(--panel);outline:2px solid var(--warm)}
+h1{font-size:1.9rem;margin:1rem 0 .5rem}
+main{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.5rem clamp(1.2rem,4vw,3rem)}
+h2{font-size:2rem;margin:.3rem 0 1rem}
+h3{margin:2rem 0 .3rem;color:var(--warm)}
+section img,iframe{display:block;max-width:100%;border-radius:.6rem}
+figure{margin:1.2rem 0}figcaption{font-size:.95rem;opacity:.8}
+iframe{width:100%;aspect-ratio:16/9;border:0}
+footer{text-align:center;font-size:.9rem;padding:1rem}
+@media (max-width:760px){.page{grid-template-columns:minmax(0,1fr)}aside{position:static}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a><a href="#research">Research</a><a href="#outreach">Outreach</a><a href="#hobbies">Hobbies</a><a href="#blog">Blog</a><a href="#contact">Contact</a><a href="images/ArthurMagalhaes_CV.pdf">CV</a>
+</nav>
+<div class="page">
+<aside>
+<img src="images/profile.jpg" alt="Arthur S. Magalhães" onerror="this.onerror=null;this.src='https://github.com/ArthurSMg.png'">
+<h1>Arthur S. Magalhães</h1>
+<p>Astrophysics Ph.D. student at the Nicolaus Copernicus Astronomical Center, Warsaw</p>
+<p><em>Something between an observer and a computational astrophysicist</em></p>
+</aside>
+<main>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<section id="about">
+<h2>About me</h2>
+<p>Olá! My name is Arthur Silva Magalhães, and I am currently pursuing my Ph.D. in Astrophysics at the Nicolaus Copernicus Astronomical Center of the Polish Academy of Sciences (CAMK PAN), Poland’s leading astronomical institution. My supervisor is Dr. Abbas Askar, and I am a member of the MOnte Carlo Cluster simulAtor (MOCCA) group, using the Monte Carlo method to simulate star clusters!</p>
+<p>I received my B.Sc. (2023, Physics) and M.Sc. (2026, Astronomy) degrees from the University of São Paulo (USP), under the supervision of Prof. Jane Gregorio-Hetem. During this time I worked on the observational characterization of (very) young open stellar clusters, using photometric (infrared and optical) and astrometric (Gaia DR3) data. During my master’s I also did an exchange semester at Uppsala University, working under the supervision of Prof. Andreas Korn on the analysis of VLT FLAMES-UVES data to probe atomic diffusion in the globular cluster NGC 6397.</p>
+<p>As you can see, my passion is <strong>star clusters</strong>, which I have worked on from nearly all fronts: photometry, spectroscopy, simulations… if it’s related to clusters, I am in!</p>
+<h3>Beyond research</h3>
+<p>I am a proud Brazilian! Although I have lived in São Paulo for most of my twenties, I was born and grew up in the best Brazilian city of all time, Belo Horizonte (the capital of Minas Gerais, also the best state).</p>
+<p>If you are ever in Warsaw and want to grab a beer, please do let me know!</p>
+<figure><img src="images/Uppsala_Defense.jpg" alt="Arthur giving a talk"><figcaption>Presenting my research at the Department of Physics and Astronomy in Uppsala.</figcaption></figure>
+<figure><img src="images/OPD.png" alt="Arthur in front of a telescope"><figcaption>In front of the biggest telescope on Brazilian soil, the 1.6 m Perkin-Elmer at Pico dos Dias Observatory (OPD).</figcaption></figure>
+</section>
 
-				<!-- Header -->
-					<header id="header">
-						<div class="content">
-							<div class="inner">
-								<h1>Arthur S. Magalhães</h1>
-								<p>Astrophysics P.hD. student at Nicolaus Copernicus Astronomical Center, Warsaw</p>
-								<p>Something between an observer and a computational astrophysicist</p>
-							</div>
-						</div>
-						<nav>
-							<ul>
-								<li><a href="#intro">About</a></li>
-								<li><a href="#work">Research</a></li>
-								<li><a href="images/ArthurMagalhaes_CV.pdf">CV</a></li>
-								<li><a href="#outreach">Outreach</a></li>
-								<li><a href="#contact">Contact</a></li>
-								<!--<li><a href="#elements">Elements</a></li>-->
-							</ul>
-						</nav>
-					</header>
+<section id="research">
+<h2>Research</h2>
+<p>My research focuses on star clusters (the best objects in the universe), at the intersection of observational and computational astrophysics. During my undergraduate and master’s research I worked with infrared data of young open clusters and the analysis of their pre-main-sequence stars. During my exchange at Uppsala University, I worked on the abundance analysis of metal-poor stars in globular clusters.</p>
+<h3>Infrared photometry of open clusters</h3>
+<p>During my master’s, I studied the young open clusters <a href="http://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Collinder+205&submit=SIMBAD+search">Collinder 205</a> and <a href="http://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Ruprecht+79&submit=SIMBAD+search">Ruprecht 79</a> using near-infrared observations from the Spartan camera on the SOAR Telescope (in Chile!), complemented by public 2MASS data. The Spartan images revealed faint stars not detected by 2MASS and better resolved close stars. Through a linear transformation between the photometric systems, I was able to refine and expand the 2MASS dataset.</p>
+<figure><img src="images/Brg_Kmag_linearfit.png" alt="Linear fit between magnitudes"><figcaption>Correlation between the K magnitude and the Brγ filter for Collinder 205 Spartan sources.</figcaption></figure>
+<h3>Cluster characterization</h3>
+<p>Determining which stars are true cluster members is a very tricky task. I developed a methodology to constrain membership through a multi-dimensional analysis of proper motion, position and parallax space. With these results I determined the clusters’ mean astrophysical parameters and their most probable distances, using Bayesian inference on Gaia DR3 parallaxes.</p>
+<figure><img src="images/VPD_Coll205.png" alt="Vector point diagram"><figcaption>Vector point diagram of Collinder 205: identified cluster stars (green) and field stars (gray).</figcaption></figure>
+<h3>Young stellar objects</h3>
+<p>One of my major interests is the study of young stellar objects (YSOs), specifically pre-main-sequence stars such as the well-known T Tauri stars. They represent the past of our Sun, and studying their protoplanetary disks helps constrain the formation of stellar systems and star formation itself! The open clusters I study are very young and contain many such stars, which I select and characterize for further analysis.</p>
+<figure><img src="images/pds70.jpg" alt="Protoplanetary disk of PDS 70"><figcaption>T Tauri star PDS 70 observed by ALMA. Credit: ESO.</figcaption></figure>
+<h3>Globular cluster NGC 6397</h3>
+<p>I have also worked with (the total opposite) metal-poor stars. At Uppsala, I developed two projects studying atomic diffusion in 18 stars at different evolutionary stages, using VLT FLAMES-UVES data. For this I learned to work with webSME (Spectroscopy Made Easy) and spectroscopic data. Our main result was an atomic diffusion trend in Ni, in both LTE and NLTE, not published before. The results are on the DiVA portal: <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2:1997078">first project</a> and <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2:1997081">second project</a>.</p>
+<figure><img src="images/websme_ni.png" alt="Nickel abundance trends"><figcaption>Ni diffusion trends from 18 metal-poor stars in NGC 6397.</figcaption></figure>
+</section>
 
-				<!-- Main -->
-					<div id="main">
+<section id="outreach">
+<h2>Outreach</h2>
+<h3>YouTube channel</h3>
+<p>I run an <a href="https://www.youtube.com/@ArthurMagalhaesAstro">independent YouTube channel</a> about life in academia, astrophysics, study tips and software tutorials. The videos are in Portuguese, and the goal is to inspire young Brazilian students to pursue scientific careers by sharing my real experiences, achievements and struggles.</p>
+<iframe src="https://www.youtube.com/embed/FiOnAZ4-UJg" title="Video from my channel" allowfullscreen loading="lazy"></iframe>
+<h3>Astropontos and Astrobites</h3>
+<p><a href="https://astropontos.org/">Astropontos</a> is the Portuguese equivalent of <a href="https://astrobites.org/">Astrobites</a>: a blog where graduate students summarize the latest <a href="https://arxiv.org/archive/astro-ph">arXiv astro-ph</a> papers, making recent developments accessible to undergraduates and aspiring researchers. It also covers conference results, grad school tips and tutorials. I have been an active member since 2025, and you can <a href="https://astropontos.org/author/arthursmaga/">read my posts here</a>.</p>
+<p>I have also published guest posts at Astrobites, <a href="https://astrobites.org/2026/02/03/blue-stragglers-ngc-1851/">such as this one on blue stragglers</a>.</p>
+</section>
 
-						<!-- Intro -->
-							<article id="intro">
-								<h2 class="major">About Me</h2>
-								<span class="image main"><img src="images/Uppsala_River.png" alt="" /></span>
-								<p>Olá! My name is Arthur Silva Magalhães, and I am currently pursuing my Ph.D. in Astrophysics at the Nicolaus Copernicus Astronomical Center of the Polish Academy of Sciences (CAMK PAN), Poland's leading astronomical 
-								institution. My supervisor is Dr. Abbas Askar, and I am member of the MOnte Carlo Cluster simulAtor (MOCCA) group, using Monte Carlo method to simulate star clusters! </p>
+<section id="hobbies">
+<h2>Hobbies</h2>
+<p>Apart from academia, I am passionate about a number of subjects.</p>
+<h3>Rowing</h3>
+<p>I am a rower, currently rowing with the <a href="https://twdw.pl/en/welcome/">TWDW rowing club</a> on the Vistula river!</p>
+<h3>Music</h3>
+<p>I love playing the acoustic guitar, and you can find me playing lots of Brazilian songs with friends or at parties.</p>
+<h3>Reading</h3>
+<p>I try to read as much literature as I can (to refresh a bit from all the papers), mainly magical realism, sci-fi, fantasy and non-fiction.</p>
+</section>
 
-								<p>I received my B.Sc. (2023, Physics) and M.Sc. (2026, Astronomy) degrees from São Paulo University (USP), under the supervision of Prof. Jane Gregorio-Hetem. During this time I worked on the observational characterization of open (very) young stellar clusters, using photometric (infrared and optical) + 
-									astrometric (Gaia DR3) data. During my masters I also did an exchange semester at Uppsala University, working under the supervision of Prof. Andreas Korn, on the analysis of VLT FLAMES-UVES data for probing atomic diffusion
-								on the globular cluster NGC 6397.</p>
-								
-								<p>As you can see, my passion is *star clusters*. Which I have worked in nearly all fronts: photometry, spectrocopy, simulations... if its related with clusters, I am in!</p>
+<section id="blog">
+<h2>Blog</h2>
+<div id="posts"></div>
+</section>
 
-								<p>I am a proud Brazilian! Altough I have lived in São Paulo for most of my twenties, I was born and grew up in the best brazilian city of all time, Belo Horizonte (the capital of Minas Gerais state - also the best state). 
-								    Apart from academia, I am passionate about a number of subjects and have many hobbies. I am a rower, and currently I am rowing with the <a href="https://twdw.pl/en/welcome/">TWDW rowing club</a> at the Vistula river! 
-									I love playing the acoustic guitar, and you can find me playing a lot of brazilian songs with friends or at parties. I try to read as much literature as I can (to refresh a bit from all the papers), and I mainly read magical realism, 
-									sci-fi, fantasy and non-fiction books. Finally, I also have a <a href="https://www.youtube.com/@ArthurMagalhaesAstro/videos">youtube channel</a> where I post more or less frequently about my life in academia, software tutorials and some outreach (only in PT-BR for now). It is a quite challange to 
-									balance all of this with research and Ph.D. life, but I think one complements the other in the best possible way :) </p>
-
-								<p>If you are ever in Warsaw and wants to grab a beer, please do let me know!</p>
-
-								<p> This is me presenting my research work for the Physics and Astronomy Department at Uppsala!<p>
-									<span class="image main"><img src="images/Uppsala_Defense.jpg" alt="" /></span>
-
-								<p> This is me in front of the biggest telescope on Brazilian soil, the 1.6 m Perkin-Elmer telescope at Pico dos Dias Observatory (OPD).<p>
-									<span class="image main"><img src="images/OPD.png" alt="" /></span>
-							</article>
-
-						<!-- Work -->
-							<article id="work">
-								<h2 class="major">Research</h2>
-								<p>NOT UP TO DATE. TBD.</p>p
-
-								
-								<p>My research mainly focus on star clusters (the best objects in the universe), and the intersection between observational and computational astrophysics. During my undergraduate and master's research 
-								I worked with infrared data of young open star clusters and the analysis of its Pre-Main Sequence stars. While, during my exchange semester at Uppsala University, I worked with globular clusters and the abundance analysis of metal poor-stars.</p>
-								<p>Below you can find a summary of my research and my main interests: </p>
-
-								<h3>Open Star Clusters</h3>
-								<h4>Infrared Photometry</h4>
-								<p>During my Master’s research, I studied the young open clusters <a href="http://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Collinder+205&submit=SIMBAD+search">Collinder 205</a>  and 
-									<a href="http://simbad.u-strasbg.fr/simbad/sim-basic?Ident=Ruprecht+79&submit=SIMBAD+search">Ruprecht 79</a>  using near-infrared observations from the Spartan camera on the SOAR Telescope (in Chile!), 
-									complemented by public data from the 2MASS catalog. The Spartan images revealed faint stars not detected by 2MASS and also better resolved stars close together. Therefore, through a linear transformation between the 
-									photometric systems, I was able to refine and expanded the 2MASS dataset. </p>
-
-								<span class="image main"><img src="images/Brg_Kmag_linearfit.png" alt="" /> <figcaption>Correlation between the Kmag and the Brgamma filters for the Collinder 205 spartan sources.</figcaption></span>
-
-								<h4>Cluster Characterization</h4>
-								<p> Characterizing star clusters, particularly determining which stars are true members, is a very tricky task. During my Master's reserach, I developed a methodology to constrain cluster membership by 
-								performing a multi-dimensional analysis of proper motion, position and paralaxe space. With this results I was able to determine the clusters' mean astrophysical parameters, as well as its most probable
-								distance, by applying a Bayesian inference method based on Gaia DR3 parallaxes.</p>
-								<span class="image main"><img src="images/VPD_Coll205.png" alt="" /> <figcaption>Vector Point Diagram of the Collinder 205 identified clusters star (green) and the field strars (gray).</figcaption></span>
-
-								<h4>Young Stellar Objects</h4>
-								<p> One of my major interests is the study of YSOs (Young Stellar Objects), specifically PMS (Pre-Main Sequence) stars, like the well known T Tauri stars. These stars represent the past
-								of our sun, and the study of its protoplanetary disk can help to constrain the formation of stellar systems and stellar formation itself! The open clusters I study are very young, containing a large number
-								of such stars, which I later characterize and select for further analysis.</p>
-								
-								<span class="image main"><img src="images/pds70.jpg" alt="" /> <figcaption>T Tauri star PDS70 observed by ALMA. Credit:ESO.</figcaption></span>
-
-								<h3>Globular Clusters</h3>
-								<h4>NGC 6397</h4>
-								<p>Besides open clusters, and young stellar objects, I have also worked with (the total opposite) metal-poor stars inside globular clusters. Specifically, during my time at Uppsala University, I developed two projects 
-								aiming to study atomic diffusion in 18 stars in different evolutionary stages, using VLT-FLAMES/UVES data of the globular cluster NGC 6397. For this, I had to learn how to work with the webMSE (spectroscopy made easy)
-								software, as well as with spectroscopy data. Our main result was the finding of atomic diffusion trend in Ni, both in LTE and NLTE, that was not published before. The projects results were published in the DiVA Portal, and can be found
-								<a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2:1997078">here</a> and <a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2:1997081">here</a>. </p> 
-
-								<span class="image main"><img src="images/websme_ni.png" alt="" /> <figcaption>Ni diffusion trends found, using 18 metal-poor stars from NGC 6397.</figcaption></span>
-
-							
-							</article>
-
-						<!-- Outreach -->
-							<article id="outreach">
-							<h2 class="major">Outreach</h2>
-							<h3> Independent YouTube Content Creator</h3>
-								<p>I run an   <a href="https://www.youtube.com/@ArthurMagalhaesAstro">independent YouTube channel</a> where I mainly talk about life in academia, astrophysics, study tips, and software tutorials.
-									The videos are recorded in Portuguese, and the objective is to inspire young Brazilian students to pursue scientific careers by sharing my real-life experiences, achievements, and struggles. 
-
-						    <h4>Check out my channel! (PT-BR only)</h4>
-							<div class="video-container"  style="margin-bottom: 20px;">
-  								<iframe src="https://www.youtube.com/embed/FiOnAZ4-UJg" 
-    							title="YouTube video player" frameborder="0" 
-    							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    							allowfullscreen></iframe>
-							</div>
-
-							<h3>Astropontos & Astrobites</h3>
-								<p> <a href="https://astropontos.org/">Astropontos</a> is the Portuguese equivalent of <a href="https://astrobites.org/">Astrobites</a>. It is an astronomy blog where graduate students can post summaries of the latest papers on <a href="https://arxiv.org/archive/astro-ph">arXiv Astro-ph</a>.
-								The goal is to make recent astronomy developments easily accessible to undergraduate students and aspiring researchers. The website also includes posts on different topics as conference results, grad school tips, and tutorials.
-								I've been an active member since 2025. You can check my posts <a href="https://astropontos.org/author/arthursmaga/">here</a>! </p>
-
-								<p>I was also lucky enough to get some articles published as a guest post at Astrobites! <a href="https://astrobites.org/2026/02/03/blue-stragglers-ngc-1851/">Here is an example</a>. </p>
-							</article>
-
-						
-						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major">Contact</h2>
-
-								<ul class="icons">
-									<li> Email: arthurmaga at usp.br </li>
-									<li><a href="https://x.com/ArthurSMaga" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="https://www.youtube.com/@ArthurMagalhaesAstro" class="icon brands fa-youtube"><span class="label">Youtube</span></a></li>
-									<li><a href="https://www.linkedin.com/in/arthur-magalh%C3%A3es-837842147/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://github.com/ArthurSMg" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</article>
-
-						
-						<!-- Elements -->
-							<article id="elements">
-								<h2 class="major">Elements</h2>
-
-								<section>
-									<h3 class="major">Text</h3>
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<h5>Heading Level 5</h5>
-									<h6>Heading Level 6</h6>
-									<hr />
-									<h4>Blockquote</h4>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h4>Preformatted</h4>
-									<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: arthurmaga at usp.br</p>
+<p><a href="https://github.com/ArthurSMg">GitHub</a><br><a href="https://www.linkedin.com/in/arthur-magalh%C3%A3es-837842147/">LinkedIn</a><br><a href="https://www.youtube.com/@ArthurMagalhaesAstro">YouTube</a><br><a href="https://x.com/ArthurSMaga">X (Twitter)</a></p>
+</section>
+</main>
+</div>
+<footer>© Arthur S. Magalhães</footer>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script>
+const tabs=document.querySelectorAll('nav a[href^="#"]'),secs=document.querySelectorAll('section');
+function show(){
+  const [base,slug]=location.hash.split('/');
+  const id=[...secs].some(s=>'#'+s.id===base)?base:'#about';
+  if(id==='#blog')blog(slug);
+  secs.forEach(s=>s.hidden='#'+s.id!==id);
+  tabs.forEach(a=>a.getAttribute('href')===id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0);
 }
-
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-								</section>
-
-								<section>
-									<h3 class="major">Lists</h3>
-
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
-
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis viverra.</li>
-										<li>Felis enim feugiat.</li>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis lorem.</li>
-										<li>Felis enim et feugiat.</li>
-									</ol>
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
-
-									<h4>Actions</h4>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</section>
-
-								<section>
-									<h3 class="major">Table</h3>
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>cription</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</section>
-
-								<section>
-									<h3 class="major">Buttons</h3>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Primary</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</section>
-
-								<section>
-									<h3 class="major">Form</h3>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="demo-name">Name</label>
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-											</div>
-											<div class="field half">
-												<label for="demo-email">Email</label>
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
-											</div>
-											<div class="field">
-												<label for="demo-category">Category</label>
-												<select name="demo-category" id="demo-category">
-													<option value="">-</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="field">
-												<label for="demo-message">Message</label>
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</form>
-								</section>
-
-							</article>
-
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<p class="copyright">&copy; Arthur S. Magalhães. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
-
-			</div>
-
-		<!-- BG -->
-			<div id="bg"></div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+// Blog: the list is in posts/posts.json, each post is posts/<file>.md
+async function blog(slug){
+  const box=document.getElementById('posts');
+  try{
+    const list=await (await fetch('posts/posts.json',{cache:'no-cache'})).json();
+    const post=list.find(x=>x.file===slug);
+    if(post){
+      const res=await fetch('posts/'+post.file+'.md',{cache:'no-cache'});
+      if(!res.ok)throw 0;
+      box.innerHTML='<p><a href="#blog">Back to all posts</a></p><p><em>'+post.date+'</em></p>'+marked.parse(await res.text());
+      return;
+    }
+    box.innerHTML=list.length?'':'<p>No posts yet.</p>';
+    list.sort((a,b)=>b.date.localeCompare(a.date)).forEach(x=>{
+      const h=document.createElement('h3'),a=document.createElement('a'),d=document.createElement('p');
+      a.href='#blog/'+x.file;a.textContent=x.title;d.textContent=x.date;h.append(a);box.append(h,d);
+    });
+  }catch(e){box.innerHTML='<p>Posts could not be loaded.</p>';}
+}
+addEventListener('hashchange',show);show();
+</script>
+</body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
